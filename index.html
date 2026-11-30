@@ -37,7 +37,7 @@
 
 <section>
 <h2 class="rv">About me</h2>
-<div class="about"><div class="photo rv" id="photo"><img id="me-img" alt="Your Name"><div class="ph"><svg viewBox="0 0 48 48"><circle cx="24" cy="18" r="9"/><path d="M6 44c2-10 10-14 18-14s16 4 18 14"/></svg><b>Your photo here</b><span>Click to upload a preview, or set ME in the code for a permanent photo</span></div><span class="tagline">Your Name · Multimedia &amp; IT</span><input type="file" accept="image/*" id="me-up" hidden></div><div>
+<div class="about"><div class="photo rv" id="photo"><img id="me-img" alt="Your Name"><div class="ph"><svg viewBox="0 0 48 48"><circle cx="24" cy="18" r="9"/><path d="M6 44c2-10 10-14 18-14s16 4 18 14"/></svg><b>Your photo here</b><span class="admin-only">Admin: click to preview a photo. For a permanent photo set photo in js/config.js</span></div><span class="tagline">Your Name · Multimedia &amp; IT</span><input type="file" accept="image/*" id="me-up" hidden></div><div>
 <div class="rv"><p>I am a multimedia and IT student/practitioner who blends visuals with technology. From wireframes in Figma and posters in Illustrator to product photos, video editing, and frontend implementation.</p><p>Replace this text with your own introduction, education, and experience.</p></div>
 <div class="facts rv"><div><small>Location</small><b>Jakarta, Indonesia</b></div><div><small>Focus</small><b>UI/UX, Photo, Video, Frontend</b></div><div><small>Languages</small><b>Indonesian, English</b></div><div><small>Status</small><b style="color:var(--ac)">Open for freelance</b></div></div></div>
 </div></section>
@@ -67,7 +67,7 @@
 <main class="view" id="v-design">
 <section class="head"><p class="tag">Gallery 01</p><h2>Design works</h2>
 <div class="bar" data-page="design"><button class="on" data-f="all">All</button><button data-f="ui">UI/UX</button><button data-f="grafis">Graphic Design</button><button data-f="web">Frontend</button><label class="up">+ Add images<input type="file" accept="image/*" multiple hidden data-up="design"></label></div></section>
-<p class="note">Click a work to enlarge it. The Add button only shows images in this session; to make them permanent, replace the ITEMS list in the code with your image URLs.</p>
+<p class="note">Click a work to enlarge it. <span class="admin-only">Admin: the Add button only previews files in this browser. To publish works for everyone, add them to js/data.js.</span></p>
 <div class="grid" id="g-design"></div><div class="more"><span>See more on:</span><a href="https://www.behance.net/" target="_blank" rel="noopener">Behance ↗</a><a href="https://dribbble.com/" target="_blank" rel="noopener">Dribbble ↗</a><a href="https://www.figma.com/community" target="_blank" rel="noopener">Figma ↗</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a></div>
 </main>
 
@@ -128,7 +128,7 @@
 <main class="view" id="v-foto-video">
 <section class="head"><p class="tag">Gallery 02</p><h2>Photo &amp; video</h2>
 <div class="bar" data-page="foto-video"><button class="on" data-f="all">All</button><button data-f="foto">Photography</button><button data-f="video">Videography</button><label class="up">+ Add photo/video<input type="file" accept="image/*,video/*" multiple hidden data-up="foto-video"></label></div></section>
-<p class="note">Click to enlarge or play a video. For real videos, set src to an mp4 file URL.</p>
+<p class="note">Click to enlarge or play a video. <span class="admin-only">Admin: the Add button only previews files in this browser. To publish for everyone, add them to js/data.js.</span></p>
 <div class="grid" id="g-foto-video"></div><div class="more"><span>See more on:</span><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube ↗</a><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok ↗</a><a href="https://drive.google.com/" target="_blank" rel="noopener">Google Drive ↗</a></div>
 </main>
 
@@ -143,6 +143,7 @@
 <script src="js/config.js"></script>
 <script src="js/data.js"></script>
 <script src="js/utils.js"></script>
+<script src="js/admin.js"></script>
 <script src="js/effects.js"></script>
 <script src="js/gallery.js"></script>
 <script src="js/about.js"></script>
