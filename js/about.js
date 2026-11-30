@@ -8,7 +8,7 @@
       function setPhoto(src) { img.src = src; frame.classList.add('has'); }
 
       if (CONFIG.photo) setPhoto(CONFIG.photo);
-      frame.addEventListener('click', function (e) { if (e.target !== input) input.click(); });
+      frame.addEventListener('click', function (e) { if (App.isAdmin && e.target !== input) input.click(); });
       input.addEventListener('change', function () {
         if (input.files[0]) setPhoto(URL.createObjectURL(input.files[0]));
       });

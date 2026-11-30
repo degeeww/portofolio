@@ -66,6 +66,7 @@
 
   /* "+ Add" buttons: preview files in the current session only */
   function initUpload() {
+    if (!App.isAdmin) return;   // uploads are owner-only
     $('[data-up]').forEach(function (input) {
       input.addEventListener('change', function () {
         var page = input.dataset.up;
