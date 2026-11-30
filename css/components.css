@@ -77,3 +77,10 @@ details p{color:var(--mut);margin-top:10px}
 .photo .tagline{position:absolute;left:14px;bottom:14px;z-index:2;background:var(--ac);color:#06110d;padding:6px 14px;border-radius:99px;font-size:.8rem;font-weight:500}
 
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}.facts div{border:1.5px solid var(--ln);border-radius:18px;padding:18px 20px;transition:.3s}.facts div:hover{border-color:var(--ac);box-shadow:0 0 22px var(--gl)}.facts small{color:var(--mut)}.facts b{display:block;font:800 1rem Syne,sans-serif}
+
+/* owner-only features: hidden for visitors, shown when .is-admin is set by js/admin.js */
+.up,.admin-only{display:none}
+.is-admin .up{display:inline-block}
+.is-admin .admin-only{display:inline}
+.photo{cursor:default}
+.is-admin .photo{cursor:pointer}
